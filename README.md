@@ -200,8 +200,8 @@ yapster/
 ## ‍💻 Author
 
 **Nida Faria**
-- GitHub: [@25Kamalesh](https://github.com/nidafaria)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/nidafaria)
+- GitHub: [@nidafaria](https://github.com/nidafaria)
+- LinkedIn: [Nida Faria](https://linkedin.com/in/nidafaria)
 - Email: nidafaria13@gmail.com
 
 ## 🙏 Acknowledgments
