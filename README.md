@@ -199,10 +199,10 @@ yapster/
 
 ## ‍💻 Author
 
-**Kamalesh**
-- GitHub: [@25Kamalesh](https://github.com/25Kamalesh)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/your-profile)
-- Email: kamaleshb.2004@gmail.com
+**Nida Faria**
+- GitHub: [@25Kamalesh](https://github.com/nidafaria)
+- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/nidafaria)
+- Email: nidafaria13@gmail.com
 
 ## 🙏 Acknowledgments
 
